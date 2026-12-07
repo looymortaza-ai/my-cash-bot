@@ -1,0 +1,3 @@
+BOT_TOKEN = "9185100299:AAHT2MBc2QA8BQhJt3pHYvHWqnmix5KgQlg"
+ADMIN_ID = 8269114273  # آیدی عددی خودت
+DB_PATH = "earnbot.db"
