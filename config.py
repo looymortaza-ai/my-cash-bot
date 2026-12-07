@@ -1,3 +1,5 @@
-BOT_TOKEN = "9185100299:AAHT2MBc2QA8BQhJt3pHYvHWqnmix5KgQlg"
-ADMIN_ID = 8269114273  # آیدی عددی خودت
+import os
+
+BOT_TOKEN = os.environ.get("BOT_TOKEN")
+ADMIN_ID = int(os.environ.get("ADMIN_ID", 0))
 DB_PATH = "earnbot.db"
